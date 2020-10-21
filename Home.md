@@ -1,7 +1,7 @@
 # Prerequisites
 
 * [Node.js](https://nodejs.org/en/) Version 8 or newer
-* [Yarn](https://yarnpkg.com/). All commands should work with npm, but have only been tested with yarn.
+* [Yarn](https://classic.yarnpkg.com/lang/en/). All commands should work with npm, but have only been tested with yarn.
 
 Execute `yarn` once after cloning the project.
 
@@ -17,4 +17,4 @@ Execute `yarn` once after cloning the project.
 
 This project uses [React](https://reactjs.org) and was build with [create-react-app](https://github.com/facebook/create-react-app).
 
-All visualisations are done in [D3.js](https://d3js.org) Version 5.4. The integration with react is done through [react-faux-dom](https://github.com/Olical/react-faux-dom).
+All visualisations are done in [D3.js](https://d3js.org) Version 6.2. The integration with react is done through [react-faux-dom](https://github.com/Olical/react-faux-dom).
